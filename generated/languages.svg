@@ -148,10 +148,10 @@ div.ellipsis {
 
 <h2>Exfeen's Languages</h2>
 
-<h3>Programming · 147 repos</h3>
+<h3>Programming · 148 repos</h3>
 <div>
 <span class="progress">
-<span style="background-color: #3178c6;width: 50.340%;" class="progress-item"></span><span style="background-color: #00B4AB;width: 14.966%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 13.605%;" class="progress-item"></span><span style="background-color: #4F5D95;width: 8.163%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 4.082%;" class="progress-item"></span><span style="background-color: #dea584;width: 2.721%;" class="progress-item"></span><span style="background-color: #b07219;width: 2.041%;" class="progress-item"></span><span style="background-color: #A97BFF;width: 1.361%;" class="progress-item"></span><span style="background-color: #3572A5;width: 1.361%;" class="progress-item"></span><span style="background-color: #555555;width: 0.680%;" class="progress-item"></span><span style="background-color: #000080;width: 0.680%;" class="progress-item"></span>
+<span style="background-color: #3178c6;width: 50.676%;" class="progress-item"></span><span style="background-color: #00B4AB;width: 14.865%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 13.514%;" class="progress-item"></span><span style="background-color: #4F5D95;width: 8.108%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 4.054%;" class="progress-item"></span><span style="background-color: #dea584;width: 2.703%;" class="progress-item"></span><span style="background-color: #b07219;width: 2.027%;" class="progress-item"></span><span style="background-color: #A97BFF;width: 1.351%;" class="progress-item"></span><span style="background-color: #3572A5;width: 1.351%;" class="progress-item"></span><span style="background-color: #555555;width: 0.676%;" class="progress-item"></span><span style="background-color: #000080;width: 0.676%;" class="progress-item"></span>
 </span>
 </div>
 <ul>
@@ -161,7 +161,7 @@ div.ellipsis {
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">TypeScript</span>
-<span class="percent">50.3%</span>
+<span class="percent">50.7%</span>
 </li>
 
 <li style="animation-delay: 150ms;">
@@ -169,7 +169,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Dart</span>
-<span class="percent">15.0%</span>
+<span class="percent">14.9%</span>
 </li>
 
 <li style="animation-delay: 300ms;">
@@ -177,7 +177,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">JavaScript</span>
-<span class="percent">13.6%</span>
+<span class="percent">13.5%</span>
 </li>
 
 <li style="animation-delay: 450ms;">
@@ -185,7 +185,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">PHP</span>
-<span class="percent">8.2%</span>
+<span class="percent">8.1%</span>
 </li>
 
 <li style="animation-delay: 600ms;">
